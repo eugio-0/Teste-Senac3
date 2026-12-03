@@ -15,13 +15,5 @@
 #disponivel - true
 
 dicionario = {'nome: notebook', 'preco: 3500', 'estoque: 12'}
-print(dicionario['nome'])
-print(dicionario['preco'])
-print(dicionario['estoque'])
 
-dicionario['nome'] = 'desktop'
-print(dicionario['nome'])
-
-dicionario['preco'] = '1000000'
-print(dicionario['preco'])
 
